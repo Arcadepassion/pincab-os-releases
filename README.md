@@ -10,7 +10,7 @@ Il ne contient pas le code source complet du projet — uniquement les archives 
 
 Si vous installez Pincab OS pour la toute première fois, voici la marche à suivre :
 
-👉 **[Télécharger le Pack complet Pincab OS v1.4.0 (lien Mega)](https://mega.nz/file/iQ03GQpR#IFgmFDc7H-QS4i23QXEwTi8Kjq_U7qCHrZ88lahgi20)**
+👉 **[Télécharger le Pack complet Pincab OS v1.4.1 (lien Mega)](https://mega.nz/file/iQ03GQpR#IFgmFDc7H-QS4i23QXEwTi8Kjq_U7qCHrZ88lahgi20)**
 
 1. Extrayez l'archive **directement sur `C:\`** : vous obtenez le dossier `C:\pincab_os`.
 2. Lancez **`Pincab Setup.exe`** et réglez vos écrans, vos chemins Visual Pinball et vos contrôles, puis cliquez sur **ENREGISTRER**.
