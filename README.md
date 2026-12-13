@@ -10,7 +10,14 @@ Il ne contient pas le code source complet du projet — uniquement les archives 
 
 Si vous installez Pincab OS pour la toute première fois, voici la marche à suivre :
 
-👉 **[Télécharger le Pack complet Pincab OS v1.4.1 (lien Mega)](https://mega.nz/file/HFkkVLjT#65hLqBrP8blPoMMKnGNiyEKh-uZ8UPUIqMNdtmhOt6A)**
+👉 **[Télécharger l'installateur et le Pack complet Pincab OS v1.4.2 (dossier Mega)](https://mega.nz/folder/nYlQQZha#LBY4X9q4UDi0WMRr7ItVoQ)**
+
+Le dossier contient deux possibilités, au choix :
+
+- **`Installer_PincabOS_1.4.2.exe`** (recommandé) : l'installateur choisit le dossier d'installation, prépare Visual Pinball X, DirectOutput et les réglages de Windows, puis ouvre l'assistant de configuration.
+- **`Pack_complet_PincabOS_1.4.2.zip`** : la même chose en archive, à extraire soi-même (étapes ci-dessous).
+
+Avec le Pack complet :
 
 1. Extrayez l'archive **directement sur `C:\`** : vous obtenez le dossier `C:\pincab_os`.
 2. Lancez **`Pincab Setup.exe`** et réglez vos écrans, vos chemins Visual Pinball et vos contrôles, puis cliquez sur **ENREGISTRER**.
@@ -20,13 +27,14 @@ Le fichier `LISEZ_MOI_PREMIERE_INSTALLATION.txt` (dans le pack) reprend ces éta
 
 ✅ Ce pack regroupe tout en une seule fois : les fichiers de base **et** toutes les mises à jour déjà intégrées. Inutile de repasser par les anciennes releases publiées sur GitHub : un seul téléchargement suffit.
 
-➡️ Une fois ce pack installé, votre système est directement en **v1.4.0** et toutes les futures mises à jour se feront de manière 100 % automatique depuis le Setup.
+➡️ Une fois ce pack installé, votre système est directement en **v1.4.2** et toutes les futures mises à jour se feront de manière 100 % automatique depuis le Setup.
 
 ### Contenu du pack
 
 | Élément | Rôle |
 |---|---|
 | `Pincab OS.exe` | Le Frontend (le menu du cabinet) |
+| `pincab_jukebox.exe` | Les animations du jukebox sur les écrans (lancé par le Frontend) |
 | `Pincab Setup.exe` | Le Setup (tous les réglages) |
 | `pincab_web.exe` | La page de configuration web (téléphone, tablette, autre PC) |
 | `pincab_pup_com.exe` | Le serveur PuP PincabOS (PuP packs sans PinUP Player) |
