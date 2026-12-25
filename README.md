@@ -10,12 +10,12 @@ Il ne contient pas le code source complet du projet — uniquement les archives 
 
 Si vous installez Pincab OS pour la toute première fois, voici la marche à suivre :
 
-👉 **[Télécharger l'installateur et le Pack complet Pincab OS (dossier Mega)](https://mega.nz/folder/nYlQQZha#LBY4X9q4UDi0WMRr7ItVoQ)**
+👉 **[Télécharger l'installateur et le Pack complet Pincab OS v1.4.3 (dossier Mega)](https://mega.nz/folder/mcsCgLjI#hXSMQlmDRnVsPn8RJ64q3w)**
 
 Le dossier contient deux possibilités, au choix :
 
-- **`Installer_PincabOS_X.Y.Z.exe`** (recommandé) : l'installateur choisit le dossier d'installation, prépare Visual Pinball X, DirectOutput et les réglages de Windows, puis ouvre l'assistant de configuration.
-- **`Pack_complet_PincabOS_X.Y.Z.zip`** : la même chose en archive, à extraire soi-même (étapes ci-dessous).
+- **`Installer_PincabOS_1.4.3.exe`** (recommandé) : l'installateur choisit le dossier d'installation, prépare Visual Pinball X, DirectOutput et les réglages de Windows, puis ouvre l'assistant de configuration.
+- **`Pack_complet_PincabOS_1.4.3.zip`** : la même chose en archive, à extraire soi-même (étapes ci-dessous).
 
 Avec le Pack complet :
 
@@ -27,7 +27,7 @@ Le fichier `LISEZ_MOI_PREMIERE_INSTALLATION.txt` (dans le pack) reprend ces éta
 
 ✅ Ce pack regroupe tout en une seule fois : les fichiers de base **et** toutes les mises à jour déjà intégrées. Inutile de repasser par les anciennes releases publiées sur GitHub : un seul téléchargement suffit.
 
-➡️ Une fois ce pack installé, ouvrez le Setup → onglet **Système & Écrans** → **Mettre à jour** pour passer à la dernière version (**v1.4.3**) ; toutes les futures mises à jour se feront de manière 100 % automatique depuis le Setup.
+➡️ Une fois ce pack installé, votre système est directement en **v1.4.3** et toutes les futures mises à jour se feront de manière 100 % automatique depuis le Setup.
 
 ### Contenu du pack
 
